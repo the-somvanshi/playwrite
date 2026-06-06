@@ -1,0 +1,33 @@
+{
+  "name": "playwright-ai-image-scraper",
+  "version": "1.0.0",
+  "description": "Web scraping tool for generating images from AI services using Playwright",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "chatgpt": "node src/services/chatgpt-scraper.js",
+    "gemini": "node src/services/gemini-scraper.js",
+    "groq": "node src/services/groq-scraper.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "playwright",
+    "web-scraping",
+    "image-generation",
+    "chatgpt",
+    "gemini",
+    "groq"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

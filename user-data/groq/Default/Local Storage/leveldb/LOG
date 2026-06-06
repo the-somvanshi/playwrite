@@ -1,0 +1,9 @@
+2026/05/30-17:25:15.446 219c Reusing MANIFEST E:\JS_PROJECTS\PLAYWIRTE\user-data\groq\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/30-17:25:15.468 219c Recovering log #20
+2026/05/30-17:25:15.473 219c Reusing old log E:\JS_PROJECTS\PLAYWIRTE\user-data\groq\Default\Local Storage\leveldb/000020.log 
+2026/05/30-17:27:16.680 1fb4 Level-0 table #24: started
+2026/05/30-17:27:16.688 1fb4 Level-0 table #24: 21371 bytes OK
+2026/05/30-17:27:16.691 1fb4 Delete type=0 #20
+2026/05/30-17:29:16.680 1fb4 Level-0 table #26: started
+2026/05/30-17:29:16.686 1fb4 Level-0 table #26: 20902 bytes OK
+2026/05/30-17:29:16.688 1fb4 Delete type=0 #23
